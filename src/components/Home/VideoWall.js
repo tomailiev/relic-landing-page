@@ -60,7 +60,7 @@ const VideoWall = () => {
                                 mx: 1,
                                 position: 'relative',
                                 width: '100%',
-                                pt: '56.25%', // 16:9 aspect ratio
+                                pt: '54.5%', // 16:9 aspect ratio
                                 overflow: 'hidden',
                                 borderRadius: 0,
                                 border: '1px solid #e7d4a0',
