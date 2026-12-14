@@ -38,7 +38,7 @@ const BannerParallax = ({ bgPic }) => {
                     top: 'calc(50% - 1px)',
                     transform: 'translate(-50%, -50%)',
                     width: 'calc(100% + 2px)',
-                    height: 'calc(100% + 1px)',
+                    height: 'calc(100% + 2px)',
                     backgroundImage: `url(${bgPic})`,
                     backgroundSize: 'cover',
                     backgroundPosition: 'center',
