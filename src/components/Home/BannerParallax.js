@@ -34,11 +34,11 @@ const BannerParallax = ({ bgPic }) => {
             <Box
                 sx={{
                     position: 'absolute',
-                    left: '50%',
-                    top: '50%',
+                    left: 'calc(50% - 1px)',
+                    top: 'calc(50% - 1px)',
                     transform: 'translate(-50%, -50%)',
-                    width: '100%',
-                    height: '100%',
+                    width: 'calc(100% + 2px)',
+                    height: 'calc(100% + 2px)',
                     backgroundImage: `url(${bgPic})`,
                     backgroundSize: 'cover',
                     backgroundPosition: 'center',

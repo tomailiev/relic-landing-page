@@ -31,7 +31,7 @@ const Album = () => {
                             </Box>
                         </Grid>
                     </Grid>
-                    <Box textAlign={'left'} mt={2}>
+                    <Box textAlign={'left'} mt={4}>
                         <Typography variant="h6" fontSize={'1.3em'} color="secondary" fontWeight={'bold'} mb={1}>
                             The Program
                         </Typography>
